@@ -20,7 +20,7 @@
         Maintain separation between the artifact id and the version to help prevent
         merge conflicts between commits changing the GA and those changing the V.
     -->
-    <version>40.0.1.Final-bdf004</version>
+    <version>40.0.1.Final-bdf005</version>
 
     <packaging>pom</packaging>
 
@@ -415,7 +415,7 @@
         <version.com.github.fge.jackson-coreutils>1.8</version.com.github.fge.jackson-coreutils>
         <version.com.github.fge.json-patch>1.9</version.com.github.fge.json-patch>
         <version.com.github.fge.msg-simple>1.1</version.com.github.fge.msg-simple>
-        <version.com.github.luben.zstd-jni>1.5.7-8</version.com.github.luben.zstd-jni>
+        <version.com.github.luben.zstd-jni>1.5.7-28</version.com.github.luben.zstd-jni>
         <version.com.google.api.grpc>2.0.1</version.com.google.api.grpc>
         <version.com.google.code.gson>2.13.2</version.com.google.code.gson>
         <version.com.google.guava>33.0.0-jre</version.com.google.guava>
@@ -601,7 +601,7 @@
         <!--
             Maintain separation between these two frequently updated artifacts to avoid merge conflicts.
         -->
-        <version.org.wildfly.core>32.0.3.Final-bdf004</version.org.wildfly.core>
+        <version.org.wildfly.core>32.0.3.Final-bdf005</version.org.wildfly.core>
         <!--
             Maintain separation between these two frequently updated artifacts to avoid merge conflicts.
         -->
